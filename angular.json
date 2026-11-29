@@ -6,17 +6,22 @@
 		"ngx-chessground": {
 			"projectType": "library",
 			"root": "projects/ngx-chessground",
-			"sourceRoot": "projects/ngx-chessground/src",
+			"sourceRoot": "projects/ngx-chessground",
 			"prefix": "ngx-chessgroung",
 			"architect": {
 				"build": {
-					"builder": "@angular/build:ng-packagr",
+					"builder": "@angular/build:library",
 					"options": {
 						"tsConfig": "projects/ngx-chessground/tsconfig.lib.json",
-						"project": "projects/ngx-chessground/ng-package.json"
+						"outputPath": "dist/ngx-chessground",
+						"assets": [
+							"projects/ngx-chessground/assets"
+						]
 					},
 					"configurations": {
-						"development": {},
+						"development": {
+							"compilationMode": "full"
+						},
 						"production": {
 							"tsConfig": "projects/ngx-chessground/tsconfig.lib.prod.json"
 						}
