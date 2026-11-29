@@ -1,7 +1,7 @@
 /**
  * GMBJT Music — Gambit Bonnevoie Chess Club Songs
  *
- * 72 chess-themed songs created by the GMBJTeam using ChatGPT, Gemini, and Suno.
+ * 85 chess-themed songs created by the GMBJTeam using ChatGPT, Gemini, and Suno.
  * Full playlist: https://suno.com/playlist/12948ea4-d6cf-4a82-b27f-bf07cafb7b13
  */
 export interface GMBJTSong {
@@ -589,6 +589,110 @@ export const GMBJT_SONGS: GMBJTSong[] = [
 		duration: 161.28,
 		url: 'https://cdn1.suno.ai/f1c3584d-dc4b-4c82-bb8b-39693a80aa57.mp3',
 		sunoUrl: 'https://suno.com/song/f1c3584d-dc4b-4c82-bb8b-39693a80aa57',
+	},
+	{
+		title: 'Pogled crne dame',
+		author: 'rexma777',
+		id: 'e9c044fe-eeaa-4620-b7ae-c1635ee54e3c',
+		duration: 236.96,
+		url: 'https://cdn1.suno.ai/e9c044fe-eeaa-4620-b7ae-c1635ee54e3c.mp3',
+		sunoUrl: 'https://suno.com/song/e9c044fe-eeaa-4620-b7ae-c1635ee54e3c',
+	},
+	{
+		title: 'Mayday, Mayday, Hedy Lamarr',
+		author: 'rexma777',
+		id: '0e02c50a-9893-48bb-a711-0cedc52e74cd',
+		duration: 270,
+		url: 'https://cdn1.suno.ai/0e02c50a-9893-48bb-a711-0cedc52e74cd.mp3',
+		sunoUrl: 'https://suno.com/song/0e02c50a-9893-48bb-a711-0cedc52e74cd',
+	},
+	{
+		title: 'I’m Obchessed',
+		author: 'rexma777',
+		id: '883e01a4-a9a1-45cc-88c1-e5a53669e222',
+		duration: 174,
+		url: 'https://cdn1.suno.ai/883e01a4-a9a1-45cc-88c1-e5a53669e222.mp3',
+		sunoUrl: 'https://suno.com/song/883e01a4-a9a1-45cc-88c1-e5a53669e222',
+	},
+	{
+		title: 'Le Vice-Roi de Bonnevoie',
+		author: 'rexma777',
+		id: '1ee5f4b6-1366-4e1b-9815-d9aa5e388378',
+		duration: 172.36,
+		url: 'https://cdn1.suno.ai/1ee5f4b6-1366-4e1b-9815-d9aa5e388378.mp3',
+		sunoUrl: 'https://suno.com/song/1ee5f4b6-1366-4e1b-9815-d9aa5e388378',
+	},
+	{
+		title: 'Shine, Oh Shine, Silver Moon',
+		author: 'rexma777',
+		id: '47bd597b-3715-4780-8c2d-db61d5acdbb9',
+		duration: 198.28,
+		url: 'https://cdn1.suno.ai/47bd597b-3715-4780-8c2d-db61d5acdbb9.mp3',
+		sunoUrl: 'https://suno.com/song/47bd597b-3715-4780-8c2d-db61d5acdbb9',
+	},
+	{
+		title: 'Made in Bonnevoie',
+		author: 'rexma777',
+		id: 'e4efbd33-734d-4e65-b641-033654195d09',
+		duration: 360,
+		url: 'https://cdn1.suno.ai/e4efbd33-734d-4e65-b641-033654195d09.mp3',
+		sunoUrl: 'https://suno.com/song/e4efbd33-734d-4e65-b641-033654195d09',
+	},
+	{
+		title: "Gambit, c'est moi — Warehouse Techno",
+		author: 'rexma777',
+		id: '395f81e4-89ca-4f0c-b420-f14dca914aeb',
+		duration: 258.8,
+		url: 'https://cdn1.suno.ai/395f81e4-89ca-4f0c-b420-f14dca914aeb.mp3',
+		sunoUrl: 'https://suno.com/song/395f81e4-89ca-4f0c-b420-f14dca914aeb',
+	},
+	{
+		title: 'My Shining Black Queen',
+		author: 'rexma777',
+		id: '62e83756-0cfc-424c-8834-6a9c26c4ba44',
+		duration: 232.4,
+		url: 'https://cdn1.suno.ai/62e83756-0cfc-424c-8834-6a9c26c4ba44.mp3',
+		sunoUrl: 'https://suno.com/song/62e83756-0cfc-424c-8834-6a9c26c4ba44',
+	},
+	{
+		title: 'Wicked July',
+		author: 'rexma777',
+		id: '39006756-737e-4d48-ad22-d97deb193dec',
+		duration: 219.36414583333334,
+		url: 'https://cdn1.suno.ai/39006756-737e-4d48-ad22-d97deb193dec.mp3',
+		sunoUrl: 'https://suno.com/song/39006756-737e-4d48-ad22-d97deb193dec',
+	},
+	{
+		title: 'Hustlers',
+		author: 'rexma777',
+		id: '7c3e04cc-e387-4306-808c-34a0883f0aba',
+		duration: 115.4,
+		url: 'https://cdn1.suno.ai/7c3e04cc-e387-4306-808c-34a0883f0aba.mp3',
+		sunoUrl: 'https://suno.com/song/7c3e04cc-e387-4306-808c-34a0883f0aba',
+	},
+	{
+		title: 'Chica, jugamos',
+		author: 'rexma777',
+		id: 'ef554718-f0ce-4d07-a55a-c3af075ba19a',
+		duration: 199.6,
+		url: 'https://cdn1.suno.ai/ef554718-f0ce-4d07-a55a-c3af075ba19a.mp3',
+		sunoUrl: 'https://suno.com/song/ef554718-f0ce-4d07-a55a-c3af075ba19a',
+	},
+	{
+		title: 'Caro Kann (alternative version)',
+		author: 'rexma777',
+		id: '0777f836-9940-4f7f-b733-c4fa7791ba83',
+		duration: 164.8,
+		url: 'https://cdn1.suno.ai/0777f836-9940-4f7f-b733-c4fa7791ba83.mp3',
+		sunoUrl: 'https://suno.com/song/0777f836-9940-4f7f-b733-c4fa7791ba83',
+	},
+	{
+		title: 'Pape Satàn (De ludo scacchorum)',
+		author: 'rexma777',
+		id: 'cd2464c7-5e81-408e-8a19-c7c3c7ca786e',
+		duration: 184.4,
+		url: 'https://cdn1.suno.ai/cd2464c7-5e81-408e-8a19-c7c3c7ca786e.mp3',
+		sunoUrl: 'https://suno.com/song/cd2464c7-5e81-408e-8a19-c7c3c7ca786e',
 	},
 ];
 
