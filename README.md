@@ -122,7 +122,7 @@ The demo application also ships as **native desktop apps** for Windows and macOS
 2. Double-click the archive to unzip it — you'll get **`ngx-chessground.app`**.
 3. *(Optional)* Drag `ngx-chessground.app` into your **Applications** folder.
 4. **First launch only** — Gatekeeper blocks the unsigned app, so **Control-click** (right-click) the app and choose **Open** → **Open**, or click **Open** in the "Apple could not verify" dialog that appears when you double-click it.
-5. The app window opens and loads the newest available Lichess broadcast / the demo game.
+5. The app window opens without loading any games — choose a Lichess database month, open a PGN/ZIP file, enter a URL, or pick one of the demo games.
 
 *To skip the Gatekeeper prompt entirely (optional):*
 ```bash
@@ -139,7 +139,7 @@ xattr -dr com.apple.quarantine /Applications/ngx-chessground.app
 2. Right-click the archive → **Extract All…** — you'll get the **`ngx-chessground-windows`** folder. Keep it as one folder: the `.exe` needs the `.dll` beside it.
 3. Open the folder and double-click **`ngx-chessground-windows.exe`**.
 4. If SmartScreen shows "Windows protected your PC", click **More info** → **Run anyway** (unsigned build).
-5. The app window opens and loads the newest available Lichess broadcast / the demo game. Pin it to the taskbar or create a shortcut for quick access.
+5. The app window opens without loading any games — choose a Lichess database month, open a PGN/ZIP file, enter a URL, or pick one of the demo games. Pin it to the taskbar or create a shortcut for quick access.
 
 > No installation required — it's a portable app, and the bundled Stockfish engine runs locally for analysis. If the window stays blank, make sure the **Microsoft Edge WebView2 Runtime** is installed (see [Microsoft's WebView2 page](https://developer.microsoft.com/microsoft-edge/webview2/)).
 </details>

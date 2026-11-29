@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Changed
+- The example app **no longer auto-loads games when it starts**: the PGN viewer used to reload the last used Lichess broadcast archive, or probe and load the newest available month (falling back to the bundled Fischer game). It now starts with an empty game list and waits for the user to choose a source — a Lichess month, a PGN/ZIP file, a URL, pasted PGN, or one of the demo games. Persisted filters, replay settings and the last source URL are still restored, so the previous archive can be reloaded with the **Load URL** button
+
 ## [22.8.0] - 2026-10-03
 
 ### Added
