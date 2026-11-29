@@ -1,8 +1,7 @@
-import { Component, DestroyRef, inject, viewChild } from '@angular/core';
+import { Component, DestroyRef, inject } from '@angular/core';
 import { Meta, Title } from '@angular/platform-browser';
 import { NavigationEnd, Router, RouterModule } from '@angular/router';
 import { filter } from 'rxjs';
-import { MiniPlayerComponent } from './mini-player/mini-player.component';
 import { ThemeService } from './theme.service';
 
 /** Per-route title & description configuration. */
@@ -42,7 +41,7 @@ const DEFAULT_DESCRIPTION =
 	selector: 'app-root',
 	templateUrl: './app.component.html',
 	styleUrl: './app.component.scss',
-	imports: [RouterModule, MiniPlayerComponent],
+	imports: [RouterModule],
 })
 export class AppComponent {
 	private readonly titleService = inject(Title);
@@ -51,7 +50,6 @@ export class AppComponent {
 	private readonly destroyRef = inject(DestroyRef);
 
 	readonly themeService = inject(ThemeService);
-	readonly miniPlayer = viewChild(MiniPlayerComponent);
 
 	constructor() {
 		const sub = this.router.events
@@ -111,9 +109,5 @@ export class AppComponent {
 
 	toggleTheme(): void {
 		this.themeService.toggle();
-	}
-
-	toggleMusic(): void {
-		this.miniPlayer()?.togglePlayer();
 	}
 }

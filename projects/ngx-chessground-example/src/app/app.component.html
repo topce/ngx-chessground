@@ -17,16 +17,18 @@
     </div>
 
     <div class="navbar-actions">
-      <button type="button"
+      <a
         class="theme-toggle-btn music-toggle-btn"
-        (click)="toggleMusic()"
-        aria-label="Toggle music player"
-        title="Toggle music"
+        href="https://www.gambit.lu/gmbjt-music/listen/"
+        target="_blank"
+        rel="noopener noreferrer"
+        title="GMBJT Music — opens in a new tab"
       >
+        <span class="visually-hidden">Listen to GMBJT music (opens in a new tab)</span>
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>
         </svg>
-      </button>
+      </a>
 
       <button type="button" 
         class="theme-toggle-btn"
@@ -51,5 +53,3 @@
 <main class="app-content" id="app-main-content" tabindex="-1">
   <router-outlet></router-outlet>
 </main>
-
-<app-mini-player></app-mini-player>

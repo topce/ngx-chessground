@@ -159,10 +159,14 @@
   outline-offset: 2px;
 }
 
+/* Music link — opens the GMBJT listen page in a new tab */
+.music-toggle-btn {
+  text-decoration: none;
+}
+
 /* Main content area */
 .app-content {
   min-height: calc(100vh - 56px);
-  padding-bottom: 64px;
 }
 
 /* ==========================================================================
